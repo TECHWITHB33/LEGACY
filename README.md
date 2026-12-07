@@ -329,7 +329,7 @@ See [Deployment Guide](docs/DEPLOYMENT.md) for detailed instructions.
 ├── docker/               # Docker configurations
 ├── .github/workflows/    # CI/CD pipelines
 ├── docs/                 # Documentation
-└── .kiro/steering/       # Development guidelines
+
 ```
 
 ## 🤝 Contributing
