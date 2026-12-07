@@ -1,4 +1,4 @@
-# 🎓 Legacy: Student Identity & Invoice Liquidity Network
+# 🎓 Legacy: Enterprise-Grade Student Identity & Tokenized Invoice Liquidity Platform
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Rust 1.70+](https://img.shields.io/badge/Rust-1.70%2B-orange)](https://www.rust-lang.org/)
 [![Soroban Smart Contracts](https://img.shields.io/badge/Soroban-Smart%20Contracts-blue)](https://soroban.stellar.org/)
