@@ -276,35 +276,6 @@ cargo tarpaulin --out Html
 pytest --cov=src tests/
 ```
 
-## 📊 API Examples
-
-### Register User
-```bash
-curl -X POST http://localhost:8080/api/v1/auth/register \
-  -H "Content-Type: application/json" \
-  -d '{
-    "email": "student@university.edu",
-    "password": "SecurePassword123!",
-    "name": "John Doe",
-    "institution": "Federal University of Technology Minna",
-    "matric_number": "MTN/SCI/001/2023",
-    "age": 20,
-    "gender": "Male",
-    "department": "Cyber Security",
-    "phone_contact": "+2341234567890"
-  }'
-```
-
-### Login
-```bash
-curl -X POST http://localhost:8080/api/v1/auth/login \
-  -H "Content-Type: application/json" \
-  -d '{
-    "email": "student@university.edu",
-    "password": "SecurePassword123!"
-  }'
-```
-
 ### Get Blockchain
 ```bash
 curl http://localhost:8080/api/v1/blockchain/chain \
