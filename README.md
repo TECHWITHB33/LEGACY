@@ -402,7 +402,7 @@ This system handles sensitive student identity and payment data. Before deployin
 
 ## 📞 Contact
 
-- **github**:[ https://yourdomain.com](https://github.com/jc1788-byte)
+- **github**:https://github.com/jc1788-byte
 - **Email**: jessicakes1788@gmail.com
 
 
